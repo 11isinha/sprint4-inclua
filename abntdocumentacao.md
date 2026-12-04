@@ -1,2 +1,3 @@
 ## Documentação ABNT
-[INCLUA_Documentacao_Completa_ABNT.docx](https://github.com/user-attachments/files/35865246/INCLUA_Documentacao_Completa_ABNT.docx)
+[INCLUA_Documentacao_Completa_ABNT2.docx](https://github.com/user-attachments/files/35865442/INCLUA_Documentacao_Completa_ABNT2.docx)
+
